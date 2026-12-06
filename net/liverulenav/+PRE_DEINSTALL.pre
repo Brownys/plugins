@@ -1,0 +1,2 @@
+rm -f /tmp/liverulenav_natmap.json /tmp/opnsense_acl_cache.json
+rm -rf /var/db/liverulenav

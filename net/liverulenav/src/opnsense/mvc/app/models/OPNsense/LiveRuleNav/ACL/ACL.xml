@@ -1,0 +1,9 @@
+<acl>
+    <page-diagnostics-firewall-liverulenav>
+        <name>Diagnostics: Firewall Live View: Rule Navigator</name>
+        <description>Resolve firewall live log entries to their configured rules; changing a rule additionally requires the privilege of its rule page</description>
+        <patterns>
+            <pattern>api/liverulenav/resolve/*</pattern>
+        </patterns>
+    </page-diagnostics-firewall-liverulenav>
+</acl>

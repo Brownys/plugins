@@ -1,0 +1,18 @@
+Live Rule Navigator adds the configured rule responsible for a log entry
+to the details dialog of Firewall: Log Files: Live View: its description,
+type, settings and state, a jump to the rule and a logging toggle.
+
+Firewall rules are identified by their rule id. Source, destination and
+one-to-one NAT rules, which carry no rule id in the log, are resolved
+through the active pf ruleset and the rules the configuration generates.
+Automatically generated rules link to the setting that creates them and
+UPnP port mappings show their client, ports and lease. Entries that cannot
+be attributed unambiguously, or that predate a ruleset reload without a
+matching snapshot, are marked as such and are never changed.
+
+Plugin Changelog
+================
+
+1.0
+
+* Initial release
